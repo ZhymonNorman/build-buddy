@@ -1,0 +1,25 @@
+api:
+  host: 127.0.0.1
+  port: 8000
+cache_ttl_seconds: 30
+fixtures_dir: fixtures
+providers:
+  teamcity:
+    source: fixture
+    url_env: TEAMCITY_URL
+    token_env: TEAMCITY_TOKEN
+    build_types: []
+    limit: 10
+  horde:
+    source: fixture
+    url_env: HORDE_URL
+    token_env: HORDE_TOKEN
+    streams: []
+    limit: 10
+  perforce:
+    source: fixture
+    port_env: P4PORT
+    user_env: P4USER
+    password_env: P4PASSWD
+    paths: []
+    limit: 10
